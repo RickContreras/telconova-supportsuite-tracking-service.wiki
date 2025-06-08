@@ -42,6 +42,11 @@ public class MetricsConfig {
 <p>Puedes usar esta métrica dentro del <code inline="">AvanceService</code>.</p>
 <hr>
 
+Algunos links importantes:
+
+* https://docs.spring.io/spring-boot/reference/actuator/index.html
+* https://docs.micrometer.io/micrometer/reference/
+* Un video de ejemplo: https://www.youtube.com/watch?v=JnO0Oh9J6Iw
 
 </body>
 </html>
